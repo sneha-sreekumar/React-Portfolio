@@ -19,6 +19,7 @@ function App() {
       <li><Link to="/destinationdetails" >DestinationDetails</Link></li>
       <li><Link to="/gallery" >Gallery</Link></li>
       <li><Link to="/contact" >Contact</Link></li>
+      <li>Information</li>
       </ul>
     </nav>
     <Routes>

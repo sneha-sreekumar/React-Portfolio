@@ -10,6 +10,7 @@ export default function Destination() {
   return (
     <>
       <h2>Popular Destinations</h2>
+      <h2>Destinations</h2>
       <ul>
         {destinations.map((place) => (
           <li key={place.id}>
